@@ -1,0 +1,1 @@
+This is my first time creating a repository in github. I had some troulbe with nano--my ctrl o key was opening a file from my computer instead of "write out". Now I am saving this text file.
